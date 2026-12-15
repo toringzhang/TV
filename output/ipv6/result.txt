@@ -1,11 +1,12 @@
 🕘️更新时间,#genre#
-2026-12-14 09:37:29,http://cdn5.163189.xyz/163189/rthk33
+2026-12-15 15:22:36,http://cdn5.163189.xyz/163189/rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33
 CCTV-1,http://cdn5.163189.xyz/163189/cctv1
 CCTV-1,http://go.kdsvip.top/ysp/cctv1
 CCTV-2,http://cdn5.163189.xyz/163189/cctv2
+CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1797583181&sign=21e31e7bff36f1183d49ed0048b6643d&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026121116394167776AAB5AEE3B592621-U1AuOM
 CCTV-2,http://go.kdsvip.top/ysp/cctv2
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3
 CCTV-4,http://cdn5.163189.xyz/163189/cctv4
@@ -13,6 +14,7 @@ CCTV-4,http://go.kdsvip.top/ysp/cctv4
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p
 CCTV-6,http://go.kdsvip.top/ysp/cctv6
 CCTV-7,http://go.kdsvip.top/ysp/cctv7
+CCTV-9,http://cdn5.163189.xyz/163189/cctv9
 CCTV-12,http://cdn5.163189.xyz/163189/cctv12
 CCTV-12,http://go.kdsvip.top/ysp/cctv12
 CCTV-13,https://event.pull.hebtv.com/jishi/cp1.m3u8
@@ -28,16 +30,13 @@ CCTV-17,http://cdn5.163189.xyz/163189/cctv17
 
 📡卫视频道,#genre#
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-河北卫视,http://go.kdsvip.top/ysp/hbws
-江西卫视,http://go.kdsvip.top/ysp/jxws
-陕西卫视,http://go.kdsvip.top/ysp/sxws
 
 🪁动画频道,#genre#
 七龙珠,https://live.metshop.top/huya/11601966
 七龙珠,https://live.ottiptv.cc/huya/11601966
 海绵宝宝,https://live.metshop.top/douyu/3949681
 中华小当家,https://live.metshop.top/huya/11342413
-猫和老鼠,https://live.ottiptv.cc/huya/11352879
 猫和老鼠,https://live.metshop.top/huya/11352879
+猫和老鼠,https://live.ottiptv.cc/huya/11352879
 经典动漫,https://www.goodiptv.club/yy/22777075
 漫画解说,https://www.goodiptv.club/douyu/5907076
