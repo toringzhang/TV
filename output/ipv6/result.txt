@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-19 23:28:51,http://cdn5.163189.xyz/163189/rthk33
+2026-12-20 08:28:11,http://cdn5.163189.xyz/163189/rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33
@@ -31,8 +31,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
 
 🪁动画频道,#genre#
-七龙珠,https://live.metshop.top/huya/11601966
 七龙珠,https://live.ottiptv.cc/huya/11601966
+七龙珠,https://live.metshop.top/huya/11601966
 海绵宝宝,https://live.metshop.top/douyu/3949681
 中华小当家,https://live.metshop.top/huya/11342413
 猫和老鼠,https://live.ottiptv.cc/huya/11352879
