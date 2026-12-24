@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-24 10:15:07,http://cdn5.163189.xyz/163189/rthk33
+2026-12-25 01:08:08,http://cdn5.163189.xyz/163189/rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33
@@ -8,6 +8,7 @@ CCTV-2,http://cdn5.163189.xyz/163189/cctv2
 CCTV-2,http://go.kdsvip.top/ysp/cctv2
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3
 CCTV-4,http://cdn5.163189.xyz/163189/cctv4
+CCTV-5,http://go.kdsvip.top/ysp/cctv5
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p
 CCTV-6,http://go.kdsvip.top/ysp/cctv6
 CCTV-8,http://go.kdsvip.top/ysp/cctv8
@@ -23,8 +24,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 💰央视付费频道,#genre#
 
 📡卫视频道,#genre#
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
 河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
 
 🪁动画频道,#genre#
@@ -33,6 +34,7 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 七龙珠,https://live.ottiptv.cc/huya/11601966
 海绵宝宝,https://live.metshop.top/douyu/3949681
 中华小当家,https://live.metshop.top/huya/11342413
+猫和老鼠,https://lbds.us.ci/11352879
 猫和老鼠,https://live.ottiptv.cc/huya/11352879
 猫和老鼠,https://live.metshop.top/huya/11352879
 经典动漫,https://www.goodiptv.club/yy/22777075
